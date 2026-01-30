@@ -1,0 +1,5 @@
+{
+  "name": "Wedding Outfit Planner",
+  "description": "An application for a bride and groom to finalize their wedding event outfits with collaboration from family and friends. It includes task management, user administration, and communication features.",
+  "requestFramePermissions": []
+}
